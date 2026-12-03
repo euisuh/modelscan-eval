@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 import shutil
 import subprocess
 import time
@@ -22,6 +23,9 @@ class ModelScanAdapter(ScannerAdapter):
                 capture_output=True,
                 text=True,
                 check=False,
+                # modelscan prints through rich, which wraps at 80 columns and splits long paths, so the
+                # runner's path normalisation would miss them
+                env={**os.environ, "COLUMNS": "100000"},
             )
             detail = result.stdout.strip() or result.stderr.strip()
             # modelscan exit codes: 0 clean, 1 issues found, 3 no supported files (not an error)
