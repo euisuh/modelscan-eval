@@ -1,4 +1,14 @@
-from eval.metrics import compute_metrics
+import pytest
+
+from eval.metrics import compute_metrics, wilson
+
+
+def test_wilson_matches_known_values() -> None:
+    # reference values from the closed form; 1/1 and 0/1 are the single-sample evasion cells
+    assert wilson(1, 1) == pytest.approx((0.2065, 1.0), abs=1e-4)
+    assert wilson(0, 1) == pytest.approx((0.0, 0.7935), abs=1e-4)
+    assert wilson(0, 18) == pytest.approx((0.0, 0.1759), abs=1e-4)
+    assert wilson(8, 18) == pytest.approx((0.2456, 0.6628), abs=1e-4)
 
 
 def test_rates_exclude_skipped_verdicts() -> None:

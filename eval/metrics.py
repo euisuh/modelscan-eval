@@ -1,5 +1,23 @@
 from __future__ import annotations
 
+import math
+
+
+def wilson(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
+    """Wilson score interval for k successes in n trials (95% for z = 1.96).
+
+    (p + z²/2n ± z·sqrt(p(1-p)/n + z²/4n²)) / (1 + z²/n), p = k/n. Chosen over the
+    normal (Wald) interval because it stays inside [0, 1] and is not zero-width at
+    k = 0 or k = n, which is most cells here.
+    """
+    if n == 0:
+        raise ValueError("n must be positive")
+    p = k / n
+    denom = 1 + z * z / n
+    centre = (p + z * z / (2 * n)) / denom
+    half = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / denom
+    return max(0.0, centre - half), min(1.0, centre + half)
+
 
 def compute_metrics(verdicts: list[dict], items: list[dict]) -> dict:
     """Per-scanner rates plus raw counts.

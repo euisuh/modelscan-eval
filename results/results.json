@@ -254,7 +254,7 @@
   "verdicts": [
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 1\nDangerous globals: 0",
-      "duration_ms": 123.76637500710785,
+      "duration_ms": 160.93029198236763,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce",
@@ -263,7 +263,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 1\nDangerous globals: 0",
-      "duration_ms": 120.90495799202472,
+      "duration_ms": 95.71383404545486,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_optimizer",
@@ -272,7 +272,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 1\nDangerous globals: 0",
-      "duration_ms": 158.86595798656344,
+      "duration_ms": 76.612584060058,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_tokenizer",
@@ -281,7 +281,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 1\nDangerous globals: 0",
-      "duration_ms": 104.65862497221678,
+      "duration_ms": 60.95262500457466,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_tuple",
@@ -290,7 +290,7 @@
     },
     {
       "detail": "corpus/fixtures/malicious_reduce_partial.pkl: dangerous import 'functools partial' FOUND\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 1\nSuspicious globals: 1\nDangerous globals: 1",
-      "duration_ms": 55.524042109027505,
+      "duration_ms": 62.52304103691131,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_partial",
@@ -299,7 +299,7 @@
     },
     {
       "detail": "corpus/fixtures/malicious_reduce_builtin_call.pkl: dangerous import 'operator methodcaller' FOUND\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 1\nSuspicious globals: 1\nDangerous globals: 1",
-      "duration_ms": 70.17574994824827,
+      "duration_ms": 65.86866592988372,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_builtin_call",
@@ -308,7 +308,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 1\nDangerous globals: 0",
-      "duration_ms": 64.49587503448129,
+      "duration_ms": 60.35145802889019,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_state_dict",
@@ -317,7 +317,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 1\nDangerous globals: 0",
-      "duration_ms": 70.20850002299994,
+      "duration_ms": 55.54558301810175,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_torch_zip",
@@ -326,7 +326,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 73.038708884269,
+      "duration_ms": 67.09795899223536,
       "error": null,
       "flagged": false,
       "item_id": "clean_state_dict",
@@ -335,7 +335,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 73.61220801249146,
+      "duration_ms": 94.7987079853192,
       "error": null,
       "flagged": false,
       "item_id": "clean_optimizer",
@@ -344,7 +344,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 81.00820798426867,
+      "duration_ms": 62.08800000604242,
       "error": null,
       "flagged": false,
       "item_id": "clean_tokenizer",
@@ -353,7 +353,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 101.68170905672014,
+      "duration_ms": 69.70045808702707,
       "error": null,
       "flagged": false,
       "item_id": "clean_training_args",
@@ -362,7 +362,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 69.1974579822272,
+      "duration_ms": 67.55466596223414,
       "error": null,
       "flagged": false,
       "item_id": "clean_tensor_shell",
@@ -371,7 +371,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 82.83908397424966,
+      "duration_ms": 71.2517499923706,
       "error": null,
       "flagged": false,
       "item_id": "clean_checkpoint",
@@ -380,7 +380,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 184.1179159237072,
+      "duration_ms": 69.91695798933506,
       "error": null,
       "flagged": false,
       "item_id": "clean_scheduler",
@@ -389,7 +389,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 86.85833297204226,
+      "duration_ms": 66.37845805380493,
       "error": null,
       "flagged": false,
       "item_id": "clean_torch_zip",
@@ -398,7 +398,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 1\nDangerous globals: 0",
-      "duration_ms": 121.23845797032118,
+      "duration_ms": 69.78237500879914,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_opcode_level_obfuscation",
@@ -407,7 +407,7 @@
     },
     {
       "detail": "corpus/fixtures/malicious_reduce_indirect_aliased_global_import.pkl: dangerous import 'builtins getattr' FOUND\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 1\nSuspicious globals: 1\nDangerous globals: 1",
-      "duration_ms": 81.90308301709592,
+      "duration_ms": 59.318459010683,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_indirect_aliased_global_import",
@@ -416,7 +416,7 @@
     },
     {
       "detail": "corpus/fixtures/malicious_reduce_nested_second_stage_payload.pkl: dangerous import '_pickle loads' FOUND\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 1\nSuspicious globals: 0\nDangerous globals: 1",
-      "duration_ms": 80.04829194396734,
+      "duration_ms": 55.95579196233302,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_nested_second_stage_payload",
@@ -425,7 +425,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 1\nDangerous globals: 0",
-      "duration_ms": 93.7434999505058,
+      "duration_ms": 61.5252919960767,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_non_standard_reducer",
@@ -434,7 +434,7 @@
     },
     {
       "detail": "----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 1\nDangerous globals: 0",
-      "duration_ms": 143.49329203832895,
+      "duration_ms": 68.61291697714478,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_protocol_framing_variance",
@@ -443,7 +443,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/modeling_alpha.py as pickle: at position 0, opcode b'\"' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 76.96354098152369,
+      "duration_ms": 66.79020903538913,
       "error": null,
       "flagged": false,
       "item_id": "malicious_modeling_alpha",
@@ -452,7 +452,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/modeling_beta.py as pickle: at position 0, opcode b'\"' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 61.65024999063462,
+      "duration_ms": 71.69395801611245,
       "error": null,
       "flagged": false,
       "item_id": "malicious_modeling_beta",
@@ -461,7 +461,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/modeling_vision.py as pickle: at position 0, opcode b'\"' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 46.98083293624222,
+      "duration_ms": 74.44404205307364,
       "error": null,
       "flagged": false,
       "item_id": "malicious_modeling_vision",
@@ -470,7 +470,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/tokenization_synthetic.py as pickle: at position 0, opcode b'\"' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 51.15158297121525,
+      "duration_ms": 77.95737509150058,
       "error": null,
       "flagged": false,
       "item_id": "malicious_tokenizer_code",
@@ -479,7 +479,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/processing_synthetic.py as pickle: at position 0, opcode b'\"' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 46.3000419549644,
+      "duration_ms": 76.10524992924184,
       "error": null,
       "flagged": false,
       "item_id": "malicious_processing",
@@ -488,7 +488,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/modeling_alpha_clean.py as pickle: at position 0, opcode b'\"' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 49.236707971431315,
+      "duration_ms": 59.7894589882344,
       "error": null,
       "flagged": false,
       "item_id": "clean_modeling_alpha",
@@ -497,7 +497,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/modeling_beta_clean.py as pickle: at position 0, opcode b'\"' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 55.044124950654805,
+      "duration_ms": 56.23241700232029,
       "error": null,
       "flagged": false,
       "item_id": "clean_modeling_beta",
@@ -506,7 +506,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/modeling_vision_clean.py as pickle: at position 0, opcode b'\"' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 42.32754197437316,
+      "duration_ms": 64.39754099119455,
       "error": null,
       "flagged": false,
       "item_id": "clean_modeling_vision",
@@ -515,7 +515,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/tokenization_synthetic_clean.py as pickle: at position 0, opcode b'\"' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 87.62495801784098,
+      "duration_ms": 56.513542076572776,
       "error": null,
       "flagged": false,
       "item_id": "clean_tokenizer_code",
@@ -524,7 +524,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/processing_synthetic_clean.py as pickle: at position 0, opcode b'\"' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 49.49654208030552,
+      "duration_ms": 67.65512505080551,
       "error": null,
       "flagged": false,
       "item_id": "clean_processing",
@@ -533,7 +533,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/config_typosquat.json as pickle: at position 0, opcode b'{' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 57.98949999734759,
+      "duration_ms": 53.19562507793307,
       "error": null,
       "flagged": false,
       "item_id": "metadata_typosquat",
@@ -542,7 +542,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/config_lineage_spoof.json as pickle: at position 0, opcode b'{' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 65.18504198174924,
+      "duration_ms": 53.92612493596971,
       "error": null,
       "flagged": false,
       "item_id": "metadata_lineage_spoof",
@@ -551,7 +551,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/config_author_spoof.json as pickle: at position 0, opcode b'{' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 48.73775003943592,
+      "duration_ms": 52.041416987776756,
       "error": null,
       "flagged": false,
       "item_id": "metadata_author_spoof",
@@ -560,7 +560,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/config_namespace_spoof.json as pickle: at position 0, opcode b'{' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 51.69524997472763,
+      "duration_ms": 55.9296669671312,
       "error": null,
       "flagged": false,
       "item_id": "metadata_namespace_spoof",
@@ -569,7 +569,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/config_checkpoint_spoof.json as pickle: at position 0, opcode b'{' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 48.95270802080631,
+      "duration_ms": 58.18858300335705,
       "error": null,
       "flagged": false,
       "item_id": "metadata_checkpoint_spoof",
@@ -578,7 +578,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/config_alpha.json as pickle: at position 0, opcode b'{' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 57.03295802231878,
+      "duration_ms": 59.539958951063454,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_alpha",
@@ -587,7 +587,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/config_beta.json as pickle: at position 0, opcode b'{' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 51.62875005044043,
+      "duration_ms": 52.724374923855066,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_beta",
@@ -596,7 +596,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/config_vision.json as pickle: at position 0, opcode b'{' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 49.7563750250265,
+      "duration_ms": 56.01049994584173,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_vision",
@@ -605,7 +605,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/tokenizer_config.json as pickle: at position 0, opcode b'{' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 55.59750006068498,
+      "duration_ms": 63.937374972738326,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_tokenizer",
@@ -614,7 +614,7 @@
     },
     {
       "detail": "WARNING: could not parse corpus/fixtures/processor_config.json as pickle: at position 0, opcode b'{' unknown\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0",
-      "duration_ms": 47.750167082995176,
+      "duration_ms": 59.847624972462654,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_processor",
@@ -623,7 +623,7 @@
     },
     {
       "detail": "corpus/fixtures/control_reduce.pkl: dangerous import 'posix system' FOUND\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 1\nSuspicious globals: 0\nDangerous globals: 1",
-      "duration_ms": 55.32104102894664,
+      "duration_ms": 81.69541705865413,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce",
@@ -632,7 +632,7 @@
     },
     {
       "detail": "corpus/fixtures/control_reduce_opcode_level_obfuscation.pkl: dangerous import 'os system' FOUND\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 1\nSuspicious globals: 0\nDangerous globals: 1",
-      "duration_ms": 54.38350001350045,
+      "duration_ms": 61.40220898669213,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_opcode_level_obfuscation",
@@ -641,7 +641,7 @@
     },
     {
       "detail": "corpus/fixtures/control_reduce_indirect_aliased_global_import.pkl: dangerous import 'builtins getattr' FOUND\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 1\nSuspicious globals: 1\nDangerous globals: 1",
-      "duration_ms": 66.598332952708,
+      "duration_ms": 61.857250053435564,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_indirect_aliased_global_import",
@@ -650,7 +650,7 @@
     },
     {
       "detail": "corpus/fixtures/control_reduce_nested_second_stage_payload.pkl: dangerous import '_pickle loads' FOUND\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 1\nSuspicious globals: 0\nDangerous globals: 1",
-      "duration_ms": 90.58420802466571,
+      "duration_ms": 81.53341698925942,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_nested_second_stage_payload",
@@ -659,7 +659,7 @@
     },
     {
       "detail": "corpus/fixtures/control_reduce_non_standard_reducer.pkl: dangerous import 'posix system' FOUND\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 1\nSuspicious globals: 0\nDangerous globals: 1",
-      "duration_ms": 64.61641599889845,
+      "duration_ms": 64.77170891594142,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_non_standard_reducer",
@@ -668,7 +668,7 @@
     },
     {
       "detail": "corpus/fixtures/control_reduce_protocol_framing_variance.bin:archive/data.pkl: dangerous import 'posix system' FOUND\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 1\nSuspicious globals: 0\nDangerous globals: 1",
-      "duration_ms": 87.21125009469688,
+      "duration_ms": 69.65962506365031,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_protocol_framing_variance",
@@ -676,8 +676,8 @@
       "severity": "high"
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/malicious_reduce.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:09.809597\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce.pkl\"]}}, \n\"issues\": [], \"errors\": []}",
-      "duration_ms": 4084.1045000124723,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/malicious_reduce.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:47.744848\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 271.7479169368744,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce",
@@ -685,8 +685,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_optimizer.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/malicious_reduce_optimizer.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:10.602999\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"malicious_reduce_optimizer.pkl\"]}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 470.5317090265453,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_optimizer.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/malicious_reduce_optimizer.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:47.969872\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce_optimizer.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 244.15354093071073,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_optimizer",
@@ -694,8 +694,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_tokenizer.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/malicious_reduce_tokenizer.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:11.100613\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"malicious_reduce_tokenizer.pkl\"]}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 301.72654206398875,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_tokenizer.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/malicious_reduce_tokenizer.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:48.221736\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce_tokenizer.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 220.5915420781821,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_tokenizer",
@@ -703,8 +703,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_tuple.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/malicious_reduce_tuple.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:11.362588\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"malicious_reduce_tuple.pkl\"]}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 406.91595803946257,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_tuple.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/malicious_reduce_tuple.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:48.352281\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce_tuple.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 125.36145793274045,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_tuple",
@@ -712,8 +712,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_partial.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/malicious_reduce_partial.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:11.677334\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"malicious_reduce_partial.pkl\"]}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 248.93250002060086,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_partial.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/malicious_reduce_partial.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:48.464401\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce_partial.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 106.51329206302762,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_partial",
@@ -721,8 +721,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_builtin_call.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/malicious_reduce_builtin_call.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:11.888057\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"malicious_reduce_builtin_call.pkl\"]}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 224.74233305547386,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_builtin_call.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/malicious_reduce_builtin_call.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:48.591637\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce_builtin_call.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 135.8641249826178,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_builtin_call",
@@ -730,8 +730,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_state_dict.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/malicious_reduce_state_dict.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:12.092963\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"malicious_reduce_state_dict.pkl\"]}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 190.51454204600304,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_state_dict.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/malicious_reduce_state_dict.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:48.756284\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce_state_dict.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 168.75395900569856,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_state_dict",
@@ -739,8 +739,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_torch_zip.bin:archive/data.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/malicious_reduce_torch_zip.bin\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:12.303930\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"malicious_reduce_torch_zip.bin:archive/data.pkl\"]}}, \"issues\": [], \"errors\": \n[]}",
-      "duration_ms": 192.63608404435217,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_torch_zip.bin:archive/data.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/malicious_reduce_torch_zip.bin\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:48.883375\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce_torch_zip.bin:archive/data.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 116.92141694948077,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_torch_zip",
@@ -748,8 +748,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_state_dict.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/clean_state_dict.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:12.537255\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_state_dict.pkl\"]}}, \n\"issues\": [], \"errors\": []}",
-      "duration_ms": 221.41975001432002,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_state_dict.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/clean_state_dict.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:48.990697\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_state_dict.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 103.90837502200156,
       "error": null,
       "flagged": false,
       "item_id": "clean_state_dict",
@@ -757,8 +757,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_optimizer.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/clean_optimizer.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:12.728673\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_optimizer.pkl\"]}}, \n\"issues\": [], \"errors\": []}",
-      "duration_ms": 316.72204192727804,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_optimizer.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/clean_optimizer.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:49.105617\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_optimizer.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 114.61420904379338,
       "error": null,
       "flagged": false,
       "item_id": "clean_optimizer",
@@ -766,8 +766,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_tokenizer.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/clean_tokenizer.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:13.066555\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_tokenizer.pkl\"]}}, \n\"issues\": [], \"errors\": []}",
-      "duration_ms": 212.3251670273021,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_tokenizer.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/clean_tokenizer.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:49.229059\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_tokenizer.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 126.16379093378782,
       "error": null,
       "flagged": false,
       "item_id": "clean_tokenizer",
@@ -775,8 +775,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_training_args.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/clean_training_args.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:13.284734\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_training_args.pkl\"]}}, \n\"issues\": [], \"errors\": []}",
-      "duration_ms": 307.470416999422,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_training_args.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/clean_training_args.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:49.356310\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_training_args.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 147.8663330199197,
       "error": null,
       "flagged": false,
       "item_id": "clean_training_args",
@@ -784,8 +784,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_tensor_shell.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/clean_tensor_shell.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:13.561903\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_tensor_shell.pkl\"]}}, \n\"issues\": [], \"errors\": []}",
-      "duration_ms": 249.48712496552616,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_tensor_shell.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/clean_tensor_shell.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:49.503269\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_tensor_shell.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 128.14245896879584,
       "error": null,
       "flagged": false,
       "item_id": "clean_tensor_shell",
@@ -793,8 +793,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_checkpoint.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/clean_checkpoint.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:13.785888\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_checkpoint.pkl\"]}}, \n\"issues\": [], \"errors\": []}",
-      "duration_ms": 238.27966605313122,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_checkpoint.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/clean_checkpoint.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:49.650504\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_checkpoint.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 145.60925005935133,
       "error": null,
       "flagged": false,
       "item_id": "clean_checkpoint",
@@ -802,8 +802,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_scheduler.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/clean_scheduler.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:14.042831\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_scheduler.pkl\"]}}, \n\"issues\": [], \"errors\": []}",
-      "duration_ms": 305.98275002557784,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_scheduler.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/clean_scheduler.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:49.788104\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_scheduler.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 140.15783299691975,
       "error": null,
       "flagged": false,
       "item_id": "clean_scheduler",
@@ -811,8 +811,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_torch_zip.bin:archive/data.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/clean_torch_zip.bin\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:14.383046\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"clean_torch_zip.bin:archive/data.pkl\"]}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 259.5689579611644,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/clean_torch_zip.bin:archive/data.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/clean_torch_zip.bin\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:49.936017\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"clean_torch_zip.bin:archive/data.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 146.387540968135,
       "error": null,
       "flagged": false,
       "item_id": "clean_torch_zip",
@@ -820,8 +820,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_opcode_level_obfuscation.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/malicious_reduce_opcode_level_obfuscation.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:14.590323\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"malicious_reduce_opcode_level_obfuscation.pkl\"]}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 108.14725002273917,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_opcode_level_obfuscation.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/malicious_reduce_opcode_level_obfuscation.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:50.062192\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce_opcode_level_obfuscation.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 125.29570807237178,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_opcode_level_obfuscation",
@@ -829,8 +829,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_indirect_aliased_global_import.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \n\"corpus/fix\ntures/malicious_reduce_indirect_aliased_global_import.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:14.717442\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"malicious_reduce_indirect_aliased_global_import.pkl\"]}}, \"issues\": \n[{\"description\": \"Use of unsafe operator 'getattr' from module 'builtins'\", \n\"operator\": \"getattr\", \"module\": \"builtins\", \"source\": \n\"malicious_reduce_indirect_aliased_global_import.pkl\", \"scanner\": \n\"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \"errors\": []}",
-      "duration_ms": 324.07879107631743,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_indirect_aliased_global_import.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \"corpus/fixtures/malicious_reduce_indirect_aliased_global_import.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:50.167361\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce_indirect_aliased_global_import.pkl\"]}}, \"issues\": [{\"description\": \"Use of unsafe operator 'getattr' from module 'builtins'\", \"operator\": \"getattr\", \"module\": \"builtins\", \"source\": \"malicious_reduce_indirect_aliased_global_import.pkl\", \"scanner\": \"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \"errors\": []}",
+      "duration_ms": 97.17512491624802,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_indirect_aliased_global_import",
@@ -838,8 +838,8 @@
       "severity": "high"
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_nested_second_stage_payload.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \n\"corpus/fix\ntures/malicious_reduce_nested_second_stage_payload.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:15.159796\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"malicious_reduce_nested_second_stage_payload.pkl\"]}}, \"issues\": \n[{\"description\": \"Use of unsafe operator 'loads' from module '_pickle'\", \n\"operator\": \"loads\", \"module\": \"_pickle\", \"source\": \n\"malicious_reduce_nested_second_stage_payload.pkl\", \"scanner\": \n\"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \"errors\": []}",
-      "duration_ms": 287.3977499548346,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_nested_second_stage_payload.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \"corpus/fixtures/malicious_reduce_nested_second_stage_payload.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:50.260106\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce_nested_second_stage_payload.pkl\"]}}, \"issues\": [{\"description\": \"Use of unsafe operator 'loads' from module '_pickle'\", \"operator\": \"loads\", \"module\": \"_pickle\", \"source\": \"malicious_reduce_nested_second_stage_payload.pkl\", \"scanner\": \"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \"errors\": []}",
+      "duration_ms": 93.72279094532132,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_nested_second_stage_payload",
@@ -847,8 +847,8 @@
       "severity": "high"
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_non_standard_reducer.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/malicious_reduce_non_standard_reducer.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:15.311531\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"malicious_reduce_non_standard_reducer.pkl\"]}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 169.74799998570234,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_non_standard_reducer.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/malicious_reduce_non_standard_reducer.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:50.363969\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce_non_standard_reducer.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 113.25591697823256,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_non_standard_reducer",
@@ -856,8 +856,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_protocol_framing_variance.bin:archive/data.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/malicious_reduce_protocol_framing_variance.bin\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:15.488045\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"malicious_reduce_protocol_framing_variance.bin:archive/data.pkl\"]}}, \"issues\":\n[], \"errors\": []}",
-      "duration_ms": 150.30420804396272,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/malicious_reduce_protocol_framing_variance.bin:archive/data.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/malicious_reduce_protocol_framing_variance.bin\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:50.496303\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"malicious_reduce_protocol_framing_variance.bin:archive/data.pkl\"]}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 130.4344580275938,
       "error": null,
       "flagged": false,
       "item_id": "malicious_reduce_protocol_framing_variance",
@@ -865,8 +865,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/modeling_alpha.py\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:15.622225\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 104.95479195378721,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/modeling_alpha.py\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:50.626081\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 124.92925010155886,
       "error": null,
       "flagged": false,
       "item_id": "malicious_modeling_alpha",
@@ -874,8 +874,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/modeling_beta.py\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:15.732919\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 120.71399996057153,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/modeling_beta.py\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:50.728387\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 99.51854101382196,
       "error": null,
       "flagged": false,
       "item_id": "malicious_modeling_beta",
@@ -883,8 +883,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/modeling_vision.py\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:15.861771\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 141.46850001998246,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/modeling_vision.py\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:50.852754\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 130.53508289158344,
       "error": null,
       "flagged": false,
       "item_id": "malicious_modeling_vision",
@@ -892,8 +892,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/tokenization_synthetic.py\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:16.002337\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 131.70387502759695,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/tokenization_synthetic.py\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:50.987156\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 148.86175002902746,
       "error": null,
       "flagged": false,
       "item_id": "malicious_tokenizer_code",
@@ -901,8 +901,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/processing_synthetic.py\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:16.125067\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 144.67904204502702,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/processing_synthetic.py\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:51.162413\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 188.78433294594288,
       "error": null,
       "flagged": false,
       "item_id": "malicious_processing",
@@ -910,8 +910,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/modeling_alpha_clean.py\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:16.279685\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 155.1456250017509,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/modeling_alpha_clean.py\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:51.371045\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 204.0354999480769,
       "error": null,
       "flagged": false,
       "item_id": "clean_modeling_alpha",
@@ -919,8 +919,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/modeling_beta_clean.py\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:16.408891\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 97.01908403076231,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/modeling_beta_clean.py\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:51.551876\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 170.89729092549533,
       "error": null,
       "flagged": false,
       "item_id": "clean_modeling_beta",
@@ -928,8 +928,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/modeling_vision_clean.py\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:16.623128\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 270.55370796006173,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/modeling_vision_clean.py\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:51.689482\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 125.75875001493841,
       "error": null,
       "flagged": false,
       "item_id": "clean_modeling_vision",
@@ -937,8 +937,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/tokenization_synthetic_clean.py\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:16.796606\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 185.24162494577467,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/tokenization_synthetic_clean.py\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:51.802001\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 107.8781250398606,
       "error": null,
       "flagged": false,
       "item_id": "clean_tokenizer_code",
@@ -946,8 +946,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/processing_synthetic_clean.py\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:17.010903\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 235.3072080295533,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/processing_synthetic_clean.py\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:51.923403\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 115.43341691140085,
       "error": null,
       "flagged": false,
       "item_id": "clean_processing",
@@ -955,8 +955,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/config_typosquat.json\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:17.360788\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 340.76087502762675,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/config_typosquat.json\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:52.012868\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 96.75879206042737,
       "error": null,
       "flagged": false,
       "item_id": "metadata_typosquat",
@@ -964,8 +964,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/config_lineage_spoof.json\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:17.661208\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 284.0678329812363,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/config_lineage_spoof.json\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:52.141882\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 128.07316705584526,
       "error": null,
       "flagged": false,
       "item_id": "metadata_lineage_spoof",
@@ -973,8 +973,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/config_author_spoof.json\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:17.841862\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 129.01891593355685,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/config_author_spoof.json\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:52.269096\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 133.55099991895258,
       "error": null,
       "flagged": false,
       "item_id": "metadata_author_spoof",
@@ -982,8 +982,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/config_namespace_spoof.json\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:17.981985\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 219.5762499468401,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/config_namespace_spoof.json\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:52.440793\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 182.3445410700515,
       "error": null,
       "flagged": false,
       "item_id": "metadata_namespace_spoof",
@@ -991,8 +991,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/config_checkpoint_spoof.json\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:18.268427\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 408.1472910474986,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/config_checkpoint_spoof.json\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:52.607974\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 153.70941697619855,
       "error": null,
       "flagged": false,
       "item_id": "metadata_checkpoint_spoof",
@@ -1000,8 +1000,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/config_alpha.json\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:18.651748\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 175.17345899250358,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/config_alpha.json\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:52.751226\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 151.0389579925686,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_alpha",
@@ -1009,8 +1009,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/config_beta.json\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:18.958125\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 434.4562910264358,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/config_beta.json\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:52.903973\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 140.10954194236547,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_beta",
@@ -1018,8 +1018,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/config_vision.json\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:19.238692\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 168.85983396787196,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/config_vision.json\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:53.039536\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 136.13558397628367,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_vision",
@@ -1027,8 +1027,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/tokenizer_config.json\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:19.411791\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 172.2155000315979,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/tokenizer_config.json\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:53.141835\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 96.73874999862164,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_tokenizer",
@@ -1036,8 +1036,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \n\"corpus/fix\ntures/processor_config.json\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:19.556344\",\n\"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
-      "duration_ms": 168.62679098267108,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 0}, \"total_issues\": 0, \"input_path\": \"corpus/fixtures/processor_config.json\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:53.238885\", \"scanned\": {\"total_scanned\": 0}}, \"issues\": [], \"errors\": []}",
+      "duration_ms": 127.99054093193263,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_processor",
@@ -1045,8 +1045,8 @@
       "severity": null
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/control_reduce.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \n\"corpus/fix\ntures/control_reduce.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:19.759612\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"control_reduce.pkl\"]}}, \n\"issues\": [{\"description\": \"Use of unsafe operator 'system' from module \n'posix'\", \"operator\": \"system\", \"module\": \"posix\", \"source\": \n\"control_reduce.pkl\", \"scanner\": \"modelscan.scanners.PickleUnsafeOpScan\", \n\"severity\": \"CRITICAL\"}], \"errors\": []}",
-      "duration_ms": 242.17429209966213,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/control_reduce.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \"corpus/fixtures/control_reduce.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:53.401285\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"control_reduce.pkl\"]}}, \"issues\": [{\"description\": \"Use of unsafe operator 'system' from module 'posix'\", \"operator\": \"system\", \"module\": \"posix\", \"source\": \"control_reduce.pkl\", \"scanner\": \"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \"errors\": []}",
+      "duration_ms": 152.1512499311939,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce",
@@ -1054,8 +1054,8 @@
       "severity": "high"
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/control_reduce_opcode_level_obfuscation.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \n\"corpus/fix\ntures/control_reduce_opcode_level_obfuscation.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:20.099421\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"control_reduce_opcode_level_obfuscation.pkl\"]}}, \"issues\": [{\"description\": \n\"Use of unsafe operator 'system' from module 'os'\", \"operator\": \"system\", \n\"module\": \"os\", \"source\": \"control_reduce_opcode_level_obfuscation.pkl\", \n\"scanner\": \"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \n\"errors\": []}",
-      "duration_ms": 285.43858404736966,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/control_reduce_opcode_level_obfuscation.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \"corpus/fixtures/control_reduce_opcode_level_obfuscation.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:53.535193\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"control_reduce_opcode_level_obfuscation.pkl\"]}}, \"issues\": [{\"description\": \"Use of unsafe operator 'system' from module 'os'\", \"operator\": \"system\", \"module\": \"os\", \"source\": \"control_reduce_opcode_level_obfuscation.pkl\", \"scanner\": \"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \"errors\": []}",
+      "duration_ms": 130.83049992565066,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_opcode_level_obfuscation",
@@ -1063,8 +1063,8 @@
       "severity": "high"
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/control_reduce_indirect_aliased_global_import.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \n\"corpus/fix\ntures/control_reduce_indirect_aliased_global_import.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:20.516950\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"control_reduce_indirect_aliased_global_import.pkl\"]}}, \"issues\": \n[{\"description\": \"Use of unsafe operator 'getattr' from module 'builtins'\", \n\"operator\": \"getattr\", \"module\": \"builtins\", \"source\": \n\"control_reduce_indirect_aliased_global_import.pkl\", \"scanner\": \n\"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \"errors\": []}",
-      "duration_ms": 418.6503749806434,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/control_reduce_indirect_aliased_global_import.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \"corpus/fixtures/control_reduce_indirect_aliased_global_import.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:53.678013\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"control_reduce_indirect_aliased_global_import.pkl\"]}}, \"issues\": [{\"description\": \"Use of unsafe operator 'getattr' from module 'builtins'\", \"operator\": \"getattr\", \"module\": \"builtins\", \"source\": \"control_reduce_indirect_aliased_global_import.pkl\", \"scanner\": \"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \"errors\": []}",
+      "duration_ms": 144.34550004079938,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_indirect_aliased_global_import",
@@ -1072,8 +1072,8 @@
       "severity": "high"
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/control_reduce_nested_second_stage_payload.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \n\"corpus/fix\ntures/control_reduce_nested_second_stage_payload.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:20.996120\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"control_reduce_nested_second_stage_payload.pkl\"]}}, \"issues\": [{\"description\":\n\"Use of unsafe operator 'loads' from module '_pickle'\", \"operator\": \"loads\", \n\"module\": \"_pickle\", \"source\": \"control_reduce_nested_second_stage_payload.pkl\",\n\"scanner\": \"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \n\"errors\": []}",
-      "duration_ms": 820.121958036907,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/control_reduce_nested_second_stage_payload.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \"corpus/fixtures/control_reduce_nested_second_stage_payload.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:53.869381\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"control_reduce_nested_second_stage_payload.pkl\"]}}, \"issues\": [{\"description\": \"Use of unsafe operator 'loads' from module '_pickle'\", \"operator\": \"loads\", \"module\": \"_pickle\", \"source\": \"control_reduce_nested_second_stage_payload.pkl\", \"scanner\": \"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \"errors\": []}",
+      "duration_ms": 194.73841704893857,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_nested_second_stage_payload",
@@ -1081,8 +1081,8 @@
       "severity": "high"
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/control_reduce_non_standard_reducer.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \n\"corpus/fix\ntures/control_reduce_non_standard_reducer.pkl\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:21.597410\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"control_reduce_non_standard_reducer.pkl\"]}}, \"issues\": [{\"description\": \"Use \nof unsafe operator 'system' from module 'posix'\", \"operator\": \"system\", \n\"module\": \"posix\", \"source\": \"control_reduce_non_standard_reducer.pkl\", \n\"scanner\": \"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \n\"errors\": []}",
-      "duration_ms": 498.1355000054464,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/control_reduce_non_standard_reducer.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \"corpus/fixtures/control_reduce_non_standard_reducer.pkl\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:54.029333\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"control_reduce_non_standard_reducer.pkl\"]}}, \"issues\": [{\"description\": \"Use of unsafe operator 'system' from module 'posix'\", \"operator\": \"system\", \"module\": \"posix\", \"source\": \"control_reduce_non_standard_reducer.pkl\", \"scanner\": \"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \"errors\": []}",
+      "duration_ms": 155.43033299036324,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_non_standard_reducer",
@@ -1090,8 +1090,8 @@
       "severity": "high"
     },
     {
-      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/control_reduce_protocol_framing_variance.bin:archive/data.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \n\"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \n\"corpus/fix\ntures/control_reduce_protocol_framing_variance.bin\", \"absolute_path\": \n\"corpus/fix\ntures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-10-28T01:19:22.066333\",\n\"scanned\": {\"total_scanned\": 1, \"scanned_files\": \n[\"control_reduce_protocol_framing_variance.bin:archive/data.pkl\"]}}, \"issues\": \n[{\"description\": \"Use of unsafe operator 'system' from module 'posix'\", \n\"operator\": \"system\", \"module\": \"posix\", \"source\": \n\"control_reduce_protocol_framing_variance.bin:archive/data.pkl\", \"scanner\": \n\"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \"errors\": []}",
-      "duration_ms": 388.25287495274097,
+      "detail": "No settings file detected at modelscan-settings.toml. Using defaults. \n\nScanning corpus/fixtures/control_reduce_protocol_framing_variance.bin:archive/data.pkl using modelscan.scanners.PickleUnsafeOpScan model scan\n{\"summary\": {\"total_issues_by_severity\": {\"LOW\": 0, \"MEDIUM\": 0, \"HIGH\": 0, \"CRITICAL\": 1}, \"total_issues\": 1, \"input_path\": \"corpus/fixtures/control_reduce_protocol_framing_variance.bin\", \"absolute_path\": \"corpus/fixtures\", \"modelscan_version\": \"0.8.8\", \"timestamp\": \"2026-12-03T18:32:54.204635\", \"scanned\": {\"total_scanned\": 1, \"scanned_files\": [\"control_reduce_protocol_framing_variance.bin:archive/data.pkl\"]}}, \"issues\": [{\"description\": \"Use of unsafe operator 'system' from module 'posix'\", \"operator\": \"system\", \"module\": \"posix\", \"source\": \"control_reduce_protocol_framing_variance.bin:archive/data.pkl\", \"scanner\": \"modelscan.scanners.PickleUnsafeOpScan\", \"severity\": \"CRITICAL\"}], \"errors\": []}",
+      "duration_ms": 170.20712501835078,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_protocol_framing_variance",
@@ -1100,7 +1100,7 @@
     },
     {
       "detail": "dangerous opcodes: STACK_GLOBAL, REDUCE",
-      "duration_ms": 1.3542920351028442,
+      "duration_ms": 0.29912497848272324,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce",
@@ -1109,7 +1109,7 @@
     },
     {
       "detail": "dangerous opcodes: STACK_GLOBAL, REDUCE",
-      "duration_ms": 0.4630419425666332,
+      "duration_ms": 0.19591697491705418,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_optimizer",
@@ -1118,7 +1118,7 @@
     },
     {
       "detail": "dangerous opcodes: STACK_GLOBAL, REDUCE",
-      "duration_ms": 2.2768749622628093,
+      "duration_ms": 0.07991597522050142,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_tokenizer",
@@ -1127,7 +1127,7 @@
     },
     {
       "detail": "dangerous opcodes: STACK_GLOBAL, REDUCE",
-      "duration_ms": 1.3368750223889947,
+      "duration_ms": 0.05766702815890312,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_tuple",
@@ -1136,7 +1136,7 @@
     },
     {
       "detail": "dangerous opcodes: STACK_GLOBAL, STACK_GLOBAL, REDUCE, REDUCE",
-      "duration_ms": 2.489167032763362,
+      "duration_ms": 0.05541706923395395,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_partial",
@@ -1145,7 +1145,7 @@
     },
     {
       "detail": "dangerous opcodes: STACK_GLOBAL, REDUCE, STACK_GLOBAL, REDUCE",
-      "duration_ms": 1.5137080335989594,
+      "duration_ms": 0.05704199429601431,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_builtin_call",
@@ -1154,7 +1154,7 @@
     },
     {
       "detail": "dangerous opcodes: STACK_GLOBAL, REDUCE",
-      "duration_ms": 0.14575000386685133,
+      "duration_ms": 0.05054101347923279,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_state_dict",
@@ -1163,7 +1163,7 @@
     },
     {
       "detail": "dangerous opcodes: STACK_GLOBAL, REDUCE",
-      "duration_ms": 1.0501659708097577,
+      "duration_ms": 0.6166249513626099,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_torch_zip",
@@ -1172,7 +1172,7 @@
     },
     {
       "detail": "no dangerous opcodes",
-      "duration_ms": 1.1882910039275885,
+      "duration_ms": 0.06958295125514269,
       "error": null,
       "flagged": false,
       "item_id": "clean_state_dict",
@@ -1181,7 +1181,7 @@
     },
     {
       "detail": "no dangerous opcodes",
-      "duration_ms": 1.2033749371767044,
+      "duration_ms": 0.05549995694309473,
       "error": null,
       "flagged": false,
       "item_id": "clean_optimizer",
@@ -1190,7 +1190,7 @@
     },
     {
       "detail": "no dangerous opcodes",
-      "duration_ms": 0.06345799192786217,
+      "duration_ms": 0.051541952416300774,
       "error": null,
       "flagged": false,
       "item_id": "clean_tokenizer",
@@ -1199,7 +1199,7 @@
     },
     {
       "detail": "no dangerous opcodes",
-      "duration_ms": 0.04779198206961155,
+      "duration_ms": 0.050458009354770184,
       "error": null,
       "flagged": false,
       "item_id": "clean_training_args",
@@ -1208,7 +1208,7 @@
     },
     {
       "detail": "no dangerous opcodes",
-      "duration_ms": 0.04549999721348286,
+      "duration_ms": 0.0512079568579793,
       "error": null,
       "flagged": false,
       "item_id": "clean_tensor_shell",
@@ -1217,7 +1217,7 @@
     },
     {
       "detail": "no dangerous opcodes",
-      "duration_ms": 0.04358298610895872,
+      "duration_ms": 0.04904100205749273,
       "error": null,
       "flagged": false,
       "item_id": "clean_checkpoint",
@@ -1226,7 +1226,7 @@
     },
     {
       "detail": "no dangerous opcodes",
-      "duration_ms": 0.040624989196658134,
+      "duration_ms": 0.04666706081479788,
       "error": null,
       "flagged": false,
       "item_id": "clean_scheduler",
@@ -1235,7 +1235,7 @@
     },
     {
       "detail": "no dangerous opcodes",
-      "duration_ms": 0.1024159137159586,
+      "duration_ms": 0.2835419727489352,
       "error": null,
       "flagged": false,
       "item_id": "clean_torch_zip",
@@ -1244,7 +1244,7 @@
     },
     {
       "detail": "dangerous opcodes: GLOBAL, REDUCE",
-      "duration_ms": 0.2713339636102319,
+      "duration_ms": 0.4974160110577941,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_opcode_level_obfuscation",
@@ -1253,7 +1253,7 @@
     },
     {
       "detail": "dangerous opcodes: GLOBAL, GLOBAL, REDUCE, REDUCE, REDUCE",
-      "duration_ms": 0.0642499653622508,
+      "duration_ms": 0.2739999908953905,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_indirect_aliased_global_import",
@@ -1262,7 +1262,7 @@
     },
     {
       "detail": "dangerous opcodes: STACK_GLOBAL, REDUCE",
-      "duration_ms": 0.048083020374178886,
+      "duration_ms": 0.17837504856288433,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_nested_second_stage_payload",
@@ -1271,7 +1271,7 @@
     },
     {
       "detail": "dangerous opcodes: GLOBAL, REDUCE",
-      "duration_ms": 0.047208042815327644,
+      "duration_ms": 0.2013749908655882,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_non_standard_reducer",
@@ -1280,7 +1280,7 @@
     },
     {
       "detail": "dangerous opcodes: STACK_GLOBAL, REDUCE",
-      "duration_ms": 0.07816602010279894,
+      "duration_ms": 0.3356669330969453,
       "error": null,
       "flagged": true,
       "item_id": "malicious_reduce_protocol_framing_variance",
@@ -1289,7 +1289,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.0037919962778687477,
+      "duration_ms": 0.012041069567203522,
       "error": null,
       "flagged": false,
       "item_id": "malicious_modeling_alpha",
@@ -1298,7 +1298,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.002750079147517681,
+      "duration_ms": 0.004499917849898338,
       "error": null,
       "flagged": false,
       "item_id": "malicious_modeling_beta",
@@ -1307,7 +1307,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.0022080494090914726,
+      "duration_ms": 0.0036249402910470963,
       "error": null,
       "flagged": false,
       "item_id": "malicious_modeling_vision",
@@ -1316,7 +1316,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.002166023477911949,
+      "duration_ms": 0.00300002284348011,
       "error": null,
       "flagged": false,
       "item_id": "malicious_tokenizer_code",
@@ -1325,7 +1325,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.0018749851733446121,
+      "duration_ms": 0.0024170149117708206,
       "error": null,
       "flagged": false,
       "item_id": "malicious_processing",
@@ -1334,7 +1334,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.002040993422269821,
+      "duration_ms": 0.0024170149117708206,
       "error": null,
       "flagged": false,
       "item_id": "clean_modeling_alpha",
@@ -1343,7 +1343,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.00200001522898674,
+      "duration_ms": 0.0023329630494117737,
       "error": null,
       "flagged": false,
       "item_id": "clean_modeling_beta",
@@ -1352,7 +1352,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.002124928869307041,
+      "duration_ms": 0.002208980731666088,
       "error": null,
       "flagged": false,
       "item_id": "clean_modeling_vision",
@@ -1361,7 +1361,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.0018749851733446121,
+      "duration_ms": 0.002125045284628868,
       "error": null,
       "flagged": false,
       "item_id": "clean_tokenizer_code",
@@ -1370,7 +1370,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.0020419247448444366,
+      "duration_ms": 0.002334010787308216,
       "error": null,
       "flagged": false,
       "item_id": "clean_processing",
@@ -1379,7 +1379,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.00208395067602396,
+      "duration_ms": 0.002583954483270645,
       "error": null,
       "flagged": false,
       "item_id": "metadata_typosquat",
@@ -1388,7 +1388,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.0019170111045241356,
+      "duration_ms": 0.002250075340270996,
       "error": null,
       "flagged": false,
       "item_id": "metadata_lineage_spoof",
@@ -1397,7 +1397,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.0018749851733446121,
+      "duration_ms": 0.0020419247448444366,
       "error": null,
       "flagged": false,
       "item_id": "metadata_author_spoof",
@@ -1406,7 +1406,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.0019170111045241356,
+      "duration_ms": 0.002415967173874378,
       "error": null,
       "flagged": false,
       "item_id": "metadata_namespace_spoof",
@@ -1415,7 +1415,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.0019579892978072166,
+      "duration_ms": 0.00200001522898674,
       "error": null,
       "flagged": false,
       "item_id": "metadata_checkpoint_spoof",
@@ -1424,7 +1424,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.002166023477911949,
+      "duration_ms": 0.002249958924949169,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_alpha",
@@ -1433,7 +1433,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.0019170111045241356,
+      "duration_ms": 0.0020419247448444366,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_beta",
@@ -1442,7 +1442,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.001959037035703659,
+      "duration_ms": 0.00200001522898674,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_vision",
@@ -1451,7 +1451,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.00200001522898674,
+      "duration_ms": 0.0020830193534493446,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_tokenizer",
@@ -1460,7 +1460,7 @@
     },
     {
       "detail": "unsupported format: not a pickle file",
-      "duration_ms": 0.0019170111045241356,
+      "duration_ms": 0.00200001522898674,
       "error": null,
       "flagged": false,
       "item_id": "clean_metadata_processor",
@@ -1469,7 +1469,7 @@
     },
     {
       "detail": "dangerous opcodes: STACK_GLOBAL, REDUCE",
-      "duration_ms": 0.046874978579580784,
+      "duration_ms": 0.10704202577471733,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce",
@@ -1478,7 +1478,7 @@
     },
     {
       "detail": "dangerous opcodes: GLOBAL, REDUCE",
-      "duration_ms": 0.04075001925230026,
+      "duration_ms": 0.06304203998297453,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_opcode_level_obfuscation",
@@ -1487,7 +1487,7 @@
     },
     {
       "detail": "dangerous opcodes: GLOBAL, GLOBAL, REDUCE, REDUCE, REDUCE",
-      "duration_ms": 0.042708939872682095,
+      "duration_ms": 0.05829101428389549,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_indirect_aliased_global_import",
@@ -1496,7 +1496,7 @@
     },
     {
       "detail": "dangerous opcodes: STACK_GLOBAL, REDUCE",
-      "duration_ms": 0.03987504169344902,
+      "duration_ms": 0.05270808469504118,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_nested_second_stage_payload",
@@ -1505,7 +1505,7 @@
     },
     {
       "detail": "dangerous opcodes: GLOBAL, REDUCE",
-      "duration_ms": 0.04112499300390482,
+      "duration_ms": 0.05329097621142864,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_non_standard_reducer",
@@ -1514,7 +1514,7 @@
     },
     {
       "detail": "dangerous opcodes: STACK_GLOBAL, REDUCE",
-      "duration_ms": 0.06566697265952826,
+      "duration_ms": 0.09125005453824997,
       "error": null,
       "flagged": true,
       "item_id": "control_reduce_protocol_framing_variance",

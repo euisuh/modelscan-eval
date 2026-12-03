@@ -7,7 +7,7 @@ from pathlib import Path
 
 import yaml
 
-from eval.metrics import compute_metrics
+from eval.metrics import compute_metrics, wilson
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW_PATH = ROOT / "results/verdicts.jsonl"
@@ -19,7 +19,10 @@ MANIFEST_PATH = ROOT / "corpus/manifest.yaml"
 def format_rate(value: float | None, counts: list[int] | None = None) -> str:
     if value is None:
         return "no data"
-    return f"{value:.1%} ({counts[0]}/{counts[1]})" if counts else f"{value:.1%}"
+    if not counts:
+        return f"{value:.1%}"
+    low, high = wilson(*counts)
+    return f"{value:.1%} ({counts[0]}/{counts[1]}; {low:.1%}–{high:.1%})"
 
 
 def scanner_version(scanner: str) -> str:
