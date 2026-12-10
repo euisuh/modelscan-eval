@@ -9,7 +9,7 @@ requires-python = ">=3.10"
 dependencies = ["PyYAML"]
 
 [project.optional-dependencies]
-scanners = ["picklescan", "modelscan"]
+scanners = ["picklescan==1.0.5", "modelscan==0.8.8"]  # versions of the committed run (results/results.json)
 dev = ["pytest", "ruff"]
 
 [tool.setuptools.packages.find]
