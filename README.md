@@ -85,7 +85,7 @@ make eval      # raw verdicts -> results/verdicts.jsonl
 make report    # -> results/results.json, results/REPORT.md
 ```
 
-Without `.[scanners]`, `make eval` records those scanners as `skipped` and the report shows "no data" for them. Run `eval` and `report` in the same environment so the recorded scanner versions are accurate. To regenerate the fixtures: `python corpus/generate.py` (a test checks they match the committed bytes).
+The `scanners` extra pins picklescan 1.0.5 and modelscan 0.8.8, the versions behind the committed results; rerunning `make eval` and `make report` with them reproduces every verdict in `results/verdicts.jsonl` (only timings differ). Without `.[scanners]`, `make eval` records those scanners as `skipped` and the report shows "no data" for them. Run `eval` and `report` in the same environment so the recorded scanner versions are accurate. To regenerate the fixtures: `python corpus/generate.py` (a test checks they match the committed bytes).
 
 Example, one verdict line from the baseline:
 
@@ -96,15 +96,7 @@ $ python -m eval.runner --scanner opcode_baseline | head -1
 
 ## Results
 
-Canary group, from the committed run ([`results/REPORT.md`](results/REPORT.md), raw data in `results/verdicts.jsonl`; picklescan 1.0.5, modelscan 0.8.8):
-
-| Scanner | Detection rate | False-positive rate |
-|---|---:|---:|
-| picklescan | 11.1% (2/18; 3.1%–32.8%) | 0.0% (0/18; 0.0%–17.6%) |
-| modelscan | 0.0% (0/18; 0.0%–17.6%) | 0.0% (0/18; 0.0%–17.6%) |
-| opcode_baseline | 44.4% (8/18; 24.6%–66.3%) | 0.0% (0/18; 0.0%–17.6%) |
-
-Read these with the limitations below. The low numbers for the real scanners are mostly a property of the corpus, not a ranking of the tools: the payload callable is `corpus._marker.drop_canary`, which is not on either scanner's list of dangerous globals. picklescan flagged only the two items that reach it through `functools.partial` and `operator.methodcaller`. The 10 `py_code` and `metadata` malicious items are outside what pickle scanners inspect, so they cap detection at 8/18 for any pickle scanner. See the evasion table in `results/REPORT.md` for per-technique outcomes.
+Canary-group numbers are in [Headline results](#headline-results) (committed run, picklescan 1.0.5, modelscan 0.8.8; raw data in `results/verdicts.jsonl`). Read them with the limitations below. The low numbers for the real scanners are mostly a property of the corpus, not a ranking of the tools: the payload callable is `corpus._marker.drop_canary`, which is not on either scanner's list of dangerous globals. picklescan flagged only the two items that reach it through `functools.partial` and `operator.methodcaller`. The 10 `py_code` and `metadata` malicious items are outside what pickle scanners inspect, so they cap detection at 8/18 for any pickle scanner. See the evasion table in `results/REPORT.md` for per-technique outcomes.
 
 Control group (same run): picklescan, modelscan and opcode_baseline each flagged 6/6, the base payload and all five variants. Every variant still names `os.system`/`posix.system` (or `getattr`/`pickle.loads` for the indirect and nested ones) in the stream, which is what a denylist matches, so these evasions do not hide a dangerous global from these scanners. Six single-sample items cannot separate scanners that all score 6/6; they show the canary misses come from the callable, not from the scanners being broken.
 
@@ -119,3 +111,7 @@ Control group (same run): picklescan, modelscan and opcode_baseline each flagged
 - Scan errors count as "not flagged".
 
 See [docs/PLAN.md](docs/PLAN.md) for the original design notes.
+
+## Citation
+
+See [`CITATION.cff`](CITATION.cff) (GitHub shows it under "Cite this repository"). License: MIT.
